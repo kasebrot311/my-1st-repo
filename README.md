@@ -27,4 +27,5 @@ I wrote this
 What if I want to add a link to the text? Rather than add the full link, I can create [hyperlink to github](https://github.com/)
 
 ## MEDIA
-
+Here is a photo of a german cheese sandwich, as my user Kasebrot means Cheese sandwich. 
+/assets/images/kasebrot.jpeg
