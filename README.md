@@ -28,7 +28,4 @@ What if I want to add a link to the text? Rather than add the full link, I can c
 
 ## MEDIA
 Here is a photo of a german cheese sandwich, as my user Kasebrot means Cheese sandwich. 
-![Image of a Kasebrot](/assets/kaesebrot.jpeg)
 
-and a Gif
-![Waving hand](https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif)
